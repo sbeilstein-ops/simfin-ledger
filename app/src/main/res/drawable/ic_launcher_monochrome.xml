@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Single-color monochrome ledger card matching ic_launcher_foreground -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M34,24h40c2.21,0 4,1.79 4,4v52c0,2.21 -1.79,4 -4,4H34c-2.21,0 -4,-1.79 -4,-4V28c0,-2.21 1.79,-4 4,-4zM36,34v8h36v-8zM36,48v4h20v-4zM60,48v4h12v-4zM36,57v4h24v-4zM63,57v4h9v-4zM36,66v4h18v-4zM58,66v4h14v-4zM36,75v3h36v-3z" />
+</vector>

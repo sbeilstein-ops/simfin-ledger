@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — SimFin Ledger</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --text: #141c1a;
+      --muted: #4a5a54;
+      --accent: #0f5c46;
+      --border: #d4ddd9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1412;
+        --surface: #141c19;
+        --text: #dee6e2;
+        --muted: #a8b9b2;
+        --accent: #5fd4ae;
+        --border: #2e3c37;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      color: var(--accent);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.15rem;
+    }
+    .meta {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>SimFin Ledger</strong> · Developer: Beilstein Brewing Company · Effective Date: December 19, 2026</p>
+
+    <p>
+      <strong>SimFin Ledger</strong> is a read-only personal finance viewer built by
+      <strong>Beilstein Brewing Company</strong>. Your financial privacy is central to the app's design:
+      your data stays strictly on your device and is never sent to Beilstein Brewing Company or any
+      third-party analytics, advertising, or tracking service.
+    </p>
+
+    <h2>1. Information the App Accesses</h2>
+    <p>
+      When you connect a SimpleFIN Bridge account using a Setup Token or Access URL, SimFin Ledger
+      communicates <strong>directly</strong> with your configured SimpleFIN HTTPS server to retrieve:
+    </p>
+    <ul>
+      <li>Account names, financial institution names, currencies, and balances.</li>
+      <li>Posted and pending transaction descriptions, payees, memos, amounts, and timestamps.</li>
+      <li>Synchronization warning messages reported by SimpleFIN.</li>
+    </ul>
+    <p>
+      SimFin Ledger never asks for, sees, or stores your bank username or password.
+      You may also use <strong>Demo Mode</strong>, which generates sample data locally without making
+      any network requests.
+    </p>
+
+    <h2>2. How Data Is Stored &amp; Protected</h2>
+    <ul>
+      <li><strong>Encrypted credentials:</strong> Your SimpleFIN Access URL is encrypted using the
+        Android Keystore (<code>AES/GCM/NoPadding</code>, 256-bit key) and stored in private app storage.</li>
+      <li><strong>Local-only cache:</strong> Accounts and transactions are stored locally in a private
+        SQLite database (Room) on your device for offline viewing.</li>
+      <li><strong>Encrypted in transit:</strong> The app enforces HTTPS-only network connections
+        (<code>cleartextTrafficPermitted="false"</code>).</li>
+      <li><strong>No cloud backups:</strong> Android cloud backup and device-to-device data transfer
+        are disabled (<code>allowBackup="false"</code> and strict <code>data_extraction_rules</code>).</li>
+    </ul>
+
+    <h2>3. Data Collection &amp; Sharing</h2>
+    <p>
+      Beilstein Brewing Company does <strong>not</strong> operate any backend servers for SimFin Ledger
+      and does <strong>not</strong> collect, sell, rent, or share any personal or financial data.
+      The app contains no ads, no crash-reporting SDKs, and no third-party analytics.
+    </p>
+
+    <h2>4. Data Deletion</h2>
+    <p>
+      You can permanently delete all stored credentials, cached accounts, transactions, and sync
+      settings at any time inside the app via <strong>Settings &rarr; Disconnect &amp; Wipe Data</strong>.
+      Uninstalling the app also deletes all locally stored data. To revoke API access on the server
+      side, revoke the connection inside your SimpleFIN Bridge account.
+    </p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>
+      When you choose to connect a SimpleFIN Bridge server, your requests are governed by that
+      SimpleFIN provider's own privacy policy and terms of service (for example,
+      <a href="https://beta-bridge.simplefin.org/" rel="noopener noreferrer">SimpleFIN Bridge</a>).
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      SimFin Ledger is intended for adults managing personal finances and is not directed to children
+      under the age of 13.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If this policy changes in a future update, the revised version will be posted at this URL with
+      an updated effective date.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      Questions about this Privacy Policy can be sent to Beilstein Brewing Company at
+      <a href="mailto:sbeilstein@beilsteinbrewingcompany.com">sbeilstein@beilsteinbrewingcompany.com</a>.
+    </p>
+  </main>
+</body>
+</html>

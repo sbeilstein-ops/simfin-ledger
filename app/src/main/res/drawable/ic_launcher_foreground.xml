@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ledger card outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,28c0,-2.21 1.79,-4 4,-4h40c2.21,0 4,1.79 4,4v52c0,2.21 -1.79,4 -4,4H34c-2.21,0 -4,-1.79 -4,-4V28z" />
+    <!-- Top accent bar -->
+    <path
+        android:fillColor="#0F5C46"
+        android:pathData="M36,34h36v8H36z" />
+    <!-- Ledger lines -->
+    <path
+        android:fillColor="#8CB8A9"
+        android:pathData="M36,48h20v4H36z" />
+    <path
+        android:fillColor="#5FD4AE"
+        android:pathData="M60,48h12v4H60z" />
+    <path
+        android:fillColor="#8CB8A9"
+        android:pathData="M36,57h24v4H36z" />
+    <path
+        android:fillColor="#0F5C46"
+        android:pathData="M63,57h9v4H63z" />
+    <path
+        android:fillColor="#8CB8A9"
+        android:pathData="M36,66h18v4H36z" />
+    <path
+        android:fillColor="#5FD4AE"
+        android:pathData="M58,66h14v4H58z" />
+    <!-- Bottom balance accent -->
+    <path
+        android:fillColor="#0F5C46"
+        android:pathData="M36,75h36v3H36z" />
+</vector>

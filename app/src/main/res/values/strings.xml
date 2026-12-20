@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SimFin Ledger</string>
+    <string name="privacy_policy_url" translatable="false">https://example.com/simfin-ledger/privacy</string>
+</resources>
