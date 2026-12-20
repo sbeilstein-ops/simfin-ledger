@@ -18,15 +18,11 @@
    - **Branch:** `main` (or your default branch)
    - **Folder:** `/docs`
    - Click **Save**.
-4. Wait ~1–2 minutes; your live URL will be:
+4. Live Privacy Policy URL:
    ```text
-   https://<your-github-username>.github.io/<your-repo-name>/privacy-policy.html
+   https://sbeilstein-ops.github.io/simfin-ledger/privacy-policy.html
    ```
-5. Update `privacy_policy_url` in `app/src/main/res/values/strings.xml` with that exact live HTTPS URL and rebuild `app-release.aab`:
-   ```powershell
-   .\gradlew.bat bundleRelease
-   ```
-   *(Until you replace the placeholder URL, tapping **Privacy Policy** inside the app safely opens an in-app summary dialog instead of a broken link.)*
+5. This URL is already wired into `privacy_policy_url` in `app/src/main/res/values/strings.xml` and built into `app-release.aab`.
 
 ---
 
